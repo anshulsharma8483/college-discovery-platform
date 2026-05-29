@@ -56,13 +56,14 @@ export default function Home() {
 
             filteredColleges.map((college) => (
               <CollegeCard
-                key={college.id}
-                id={college.id}
-                name={college.name}
-                location={college.location}
-                fees={college.fees}
-                rating={college.rating}
-              />
+  key={college.id}
+  id={college.id}
+  name={college.name}
+  location={college.location}
+  fees={college.fees}
+  rating={college.rating}
+  image={college.image}
+/>
             ))
 
           ) : (
